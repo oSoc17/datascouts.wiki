@@ -5,9 +5,9 @@ Social Media Aggregator
 
 ## Pages
 
-* [Presentation](./intro)
+* [Presentation](../Introduction)
 
-* [API](./api)
+* [API](../APi-Overview)
 
 * Publications - Communications
   * [``<Hello Geek World/>``](http://open.summerofcode.be/2017/07/10/datascout-adventure/)
