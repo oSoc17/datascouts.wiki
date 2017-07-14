@@ -4,5 +4,5 @@ Welcome to the Datascouts wiki!
 
 * [Presentation](/intro)
 
-* [API](/api)
+* [API](https://github.com/oSoc17/datascouts/wiki/api)
 
