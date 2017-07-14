@@ -1,4 +1,7 @@
+# DataScouts
 Welcome to the Datascouts wiki!
+
+Social Media Aggregator
 
 ## Pages
 
